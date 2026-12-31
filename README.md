@@ -5,7 +5,7 @@
 
 **فواتير مبيعات ثنائية اللغة | Bilingual invoicing for print and digital delivery**
 
-[تشغيل النسخة المحلية بعد البدء · Open local app](http://localhost:5173/) · [دليل النشر](#deployment) · [Verification](#verification)
+[**فتح منظومة الفواتير · Launch Invoice Studio**](https://saif97o.github.io/Invoice-Studio/) · [دليل النشر](#deployment) · [Verification](#verification)
 
 Designed & Developed by Saif S. Seead.
 </div>
@@ -50,7 +50,7 @@ git push origin main
 
 The included workflow installs the locked dependencies, lints and type-checks the source, runs tests, builds the app, verifies its asset links and deploys only dist/ from main. Vite uses the Pages base path, falling back to the repository name on CI. Custom domains and user sites use the root when Pages reports an empty path. Hash navigation keeps deep links such as #/records valid without server rewrites.
 
-The included dist/ build targets /Invoice-Studio/. Rebuild for another path. To preview locally at the root, run npm run build and then npm run preview. The local development URL above assumes the default port is available.
+The included dist/ build targets /Invoice-Studio/. Rebuild for another path. To preview locally at the root, run npm run build and then npm run preview. The default development address is http://localhost:5173/.
 
 ## Verification
 
@@ -62,7 +62,7 @@ npm run build
 node tests/assets.mjs
 ```
 
-The 19 tests cover totals, localization, sequential IDs, backup compatibility, filtering, rendering, CSV safety, print selection and DOM navigation. The DOM test uses jsdom. Check browser layout at 360, 768 and 1440 pixels, keyboard navigation, light/dark mode, a multi-page A4 PDF and your actual printer before production rollout. No live deployment or Lighthouse score is implied.
+The 19 tests cover totals, localization, sequential IDs, backup compatibility, filtering, rendering, CSV safety, print selection and DOM navigation. The DOM test uses jsdom. Check browser layout at 360, 768 and 1440 pixels, keyboard navigation, light/dark mode, a multi-page A4 PDF and your actual printer before production rollout. Check the Actions tab for deployment status. No Lighthouse score is claimed.
 
 ## Architecture and privacy
 
