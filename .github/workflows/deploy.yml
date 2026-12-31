@@ -11,6 +11,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      enabled: ${{ steps.site.outputs.result }}
     permissions:
       contents: read
       pages: read
@@ -22,17 +24,26 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - name: Check Pages availability
+        id: site
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { data } = await github.rest.repos.get(context.repo)
+            if (!data.has_pages) core.notice('Select GitHub Actions under Settings > Pages, then run this workflow again.')
+            return data.has_pages
       - uses: actions/configure-pages@v5
+        if: steps.site.outputs.result == 'true'
         id: pages
       - run: npm ci
       - run: npm run verify
         env:
-          PAGES_BASE: ${{ steps.pages.outputs.base_path }}/
+          PAGES_BASE: ${{ steps.site.outputs.result == 'true' && format('{0}/', steps.pages.outputs.base_path) || '' }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && needs.build.outputs.enabled == 'true'
     needs: build
     runs-on: ubuntu-latest
     permissions:
