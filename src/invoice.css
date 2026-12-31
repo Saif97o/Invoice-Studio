@@ -1,0 +1,339 @@
+.paperbox {
+  width: 100%;
+  max-width: 620px;
+  container-type: inline-size;
+}
+.invoice {
+  background: white;
+  color: #223238;
+  position: relative;
+  width: 100%;
+  min-height: 141.43cqw;
+  box-shadow: 0 7px 22px #0f2e3b1e;
+  font-family: Arial, Tahoma, sans-serif;
+  font-size: 2.45cqw;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
+  --brand: #137b77;
+}
+.inv-topbar {
+  height: 2cqw;
+  background: var(--brand);
+}
+.inv-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 6.4cqw;
+}
+.inv-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 3cqw;
+  padding-bottom: 5cqw;
+  border-bottom: 0.35cqw solid var(--brand);
+}
+.inv-logo {
+  max-width: 19cqw;
+  max-height: 15cqw;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 1.4cqw;
+}
+.inv-logo-placeholder {
+  display: grid;
+  place-items: center;
+  width: 11cqw;
+  height: 11cqw;
+  border-radius: 2cqw;
+  background: var(--brand);
+  color: white;
+  margin-bottom: 2cqw;
+  font-size: 5cqw;
+  font-weight: bold;
+}
+.inv-store {
+  font-size: 3.7cqw;
+  font-weight: bold;
+  line-height: 1.2;
+}
+.inv-services {
+  color: #567078;
+  margin-top: 1cqw;
+  font-size: 2.35cqw;
+  white-space: pre-line;
+}
+.inv-contact {
+  white-space: pre-line;
+  color: #65777c;
+  font-size: 2.15cqw;
+  margin-top: 1.4cqw;
+}
+.inv-title {
+  text-align: end;
+  color: var(--brand);
+  font-size: 5.7cqw;
+  font-weight: 800;
+  letter-spacing: 0.1cqw;
+  line-height: 1.15;
+}
+.inv-meta {
+  margin-top: 2cqw;
+  color: #43535a;
+  text-align: end;
+  font-size: 2.4cqw;
+}
+.inv-meta strong {
+  display: block;
+  color: #1a373e;
+  font-size: 3.1cqw;
+  direction: ltr;
+}
+.inv-client {
+  margin: 5cqw 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6cqw;
+}
+.inv-client label {
+  color: var(--brand);
+  font-size: 2.25cqw;
+  font-weight: bold;
+}
+.inv-client strong {
+  font-size: 3.25cqw;
+}
+.inv-client span {
+  white-space: pre-line;
+  color: #607178;
+}
+.inv-table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  font-size: 2.35cqw;
+}
+.inv-table th {
+  background: var(--brand);
+  color: white;
+  font-weight: bold;
+  padding: 2cqw 1.3cqw;
+  text-align: start;
+}
+.inv-table td {
+  padding: 2.4cqw 1.3cqw;
+  border-bottom: 0.18cqw solid #d9e0e0;
+  vertical-align: top;
+}
+.inv-table th:first-child,
+.inv-table td:first-child {
+  text-align: center;
+  width: 8%;
+}
+.inv-table th:nth-child(3),
+.inv-table td:nth-child(3) {
+  width: 12%;
+  text-align: center;
+}
+.inv-table th:nth-child(4),
+.inv-table td:nth-child(4),
+.inv-table th:nth-child(5),
+.inv-table td:nth-child(5) {
+  width: 21%;
+  text-align: center;
+  direction: ltr;
+}
+.inv-table td:nth-child(2) {
+  white-space: pre-line;
+}
+.inv-totals {
+  margin-top: 4cqw;
+  align-self: flex-end;
+  width: 59%;
+  padding: 2.5cqw;
+  background: #f1f5f4;
+  border-top: 0.4cqw solid var(--brand);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1cqw;
+  font-weight: bold;
+  font-size: 2.8cqw;
+}
+.inv-totals strong {
+  color: var(--brand);
+  font-size: 3.2cqw;
+  direction: ltr;
+}
+.inv-words {
+  margin-top: 2.8cqw;
+  font-size: 2.4cqw;
+}
+.inv-words b {
+  color: var(--brand);
+}
+.inv-notes {
+  font-size: 2.35cqw;
+  white-space: pre-line;
+  margin-top: 3cqw;
+  color: #54666a;
+}
+.inv-footer {
+  margin-top: auto;
+  border-top: 0.24cqw solid #cbd8d8;
+  padding-top: 3cqw;
+  text-align: center;
+  font-size: 2.2cqw;
+  color: #647579;
+  white-space: pre-line;
+}
+.inv-bottom {
+  margin-top: 5cqw;
+  display: flex;
+  justify-content: space-between;
+  gap: 2cqw;
+  font-size: 2cqw;
+  color: #6c7a7d;
+}
+.inv-minimal .inv-topbar {
+  display: none;
+}
+.inv-minimal .inv-table th {
+  background: #f0f3f3;
+  color: var(--brand);
+  border-bottom: 0.3cqw solid var(--brand);
+}
+.inv-bold .inv-head {
+  background: var(--brand);
+  color: white;
+  padding: 4cqw;
+  margin: -6.4cqw -6.4cqw 0;
+  border: 0;
+}
+.inv-bold .inv-title,
+.inv-bold .inv-meta,
+.inv-bold .inv-meta strong,
+.inv-bold .inv-services,
+.inv-bold .inv-contact {
+  color: white;
+}
+#printRoot {
+  display: none;
+}
+.inv-content {
+  padding: 6.4cqw;
+}
+/* Printable document remains independent of the application theme. */
+.invoice {
+  color-scheme: light;
+  letter-spacing: normal;
+}
+.invoice[dir="rtl"] {
+  font-family: Tahoma, Arial, sans-serif;
+}
+.inv-table td:nth-child(3),
+.inv-table td:nth-child(4),
+.inv-table td:nth-child(5) {
+  font-variant-numeric: tabular-nums;
+}
+.inv-title {
+  letter-spacing: normal;
+}
+.inv-head > div {
+  min-width: 0;
+}
+.inv-totals {
+  width: min(70%, 100%);
+}
+.inv-bottom {
+  align-items: flex-end;
+}
+@page {
+  size: A4;
+  margin: 10mm;
+}
+@media print {
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .shell,
+  .toast,
+  .modal,
+  .skip-link {
+    display: none !important;
+  }
+  #printRoot {
+    display: block !important;
+  }
+  #printRoot .paperbox {
+    width: 190mm;
+    max-width: none;
+    container-type: inline-size;
+    margin: 0 auto;
+  }
+  #printRoot .invoice {
+    box-shadow: none;
+    min-height: 0;
+    overflow: visible;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  #printRoot .inv-table thead {
+    display: table-header-group;
+  }
+  #printRoot .inv-table tr {
+    break-inside: avoid;
+  }
+  #printRoot .inv-totals,
+  #printRoot .inv-words,
+  #printRoot .inv-footer,
+  #printRoot .inv-bottom {
+    break-inside: avoid;
+  }
+  #printRoot .inv-content {
+    padding: 5cqw;
+    min-height: 267mm;
+  }
+  #printRoot .inv-bold .inv-head {
+    margin: -5cqw -5cqw 0;
+  }
+}
+@media print {
+  #printRoot .invoice,
+  #printRoot .inv-content {
+    display: block;
+  }
+  #printRoot .inv-totals {
+    margin-inline-start: auto;
+  }
+  #printRoot .inv-content {
+    min-height: auto;
+  }
+  #printRoot .inv-head,
+  #printRoot .inv-client {
+    break-inside: avoid;
+  }
+  #printRoot .inv-totals {
+    break-after: avoid;
+  }
+  .draft-mark {
+    display: block;
+    text-align: center;
+    font-size: 14pt;
+    color: #833;
+  }
+  body:not(:has(#printRoot .invoice)) .shell {
+    display: block !important;
+  }
+  body:not(:has(#printRoot .invoice))
+    :is(.side, .top, button, .actions, .mobile-footer) {
+    display: none !important;
+  }
+}

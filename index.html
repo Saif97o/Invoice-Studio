@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0c1830" />
+    <meta
+      name="description"
+      content="Invoice Studio — a bilingual, privacy-first invoice workspace by Saif S. Seead. Create, customize, archive, and print your sales invoices."
+    />
+    <meta property="og:title" content="Invoice Studio — Sales workspace" />
+    <meta
+      property="og:description"
+      content="Professional invoice design, management, printing and secure local backups."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="author" content="Saif S. Seead" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; object-src 'none'; base-uri 'self'; connect-src 'self' ws://localhost:* ws://127.0.0.1:*"
+    />
+    <meta name="robots" content="index,follow" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/ui.css" />
+    <link rel="stylesheet" href="./src/invoice.css" />
+    <title>Invoice Studio — Sales workspace</title>
+  <link rel="stylesheet" href="./src/studio.css" />
+</head>
+  <body>
+    <a class="skip-link" href="#app" id="skipLink">انتقل إلى المحتوى</a>
+    <div class="shell" id="shell">
+      <aside class="side" aria-label="Main navigation">
+        <div class="brand">
+          <div class="brandmark" aria-hidden="true">
+            <img src="/favicon.svg" width="40" height="40" alt="" />
+          </div>
+          <div class="brand-text">
+            <strong>invoice<span>.</span>studio</strong
+            ><small>SALES WORKSPACE</small>
+          </div>
+        </div>
+        <div class="workspace-tag">
+          <span data-icon="shield"></span
+          ><span id="workspaceTag">مساحة العمل</span
+          ><span class="version">3.0</span>
+        </div>
+        <nav class="nav" id="nav"></nav>
+        <div class="sidebar-bottom">
+          <button class="local-box" data-page="backup">
+            <span class="status-light"></span
+            ><span id="localLabel">تخزين محلي</span
+            ><span data-icon="chevron"></span>
+          </button>
+          <div class="copyright">
+            Designed &amp; Developed by<br /><strong>Saif S. Seead.</strong>
+          </div>
+        </div>
+      </aside>
+      <main class="main">
+        <header class="top">
+          <div class="breadcrumb">
+            <span class="crumb-logo">Invoice Studio</span
+            ><span class="crumb-sep">/</span><strong id="crumb"></strong>
+          </div>
+          <div class="top-controls">
+            <span class="today"
+              ><span data-icon="calendar"></span><span id="today"></span
+            ></span>
+            <button class="utility" id="langBtn" data-action="language">
+              <span data-icon="globe"></span><span id="languageLabel"></span>
+            </button>
+            <button
+              class="utility icon-only"
+              id="themeBtn"
+              data-action="theme"
+            ></button>
+          </div>
+        </header>
+        <div class="page" id="app" tabindex="-1"></div>
+      </main>
+    </div>
+    <dialog id="proof" aria-labelledby="proofTitle">
+      <form method="dialog"><strong id="proofTitle"></strong><button class="btn" id="closeProof" value="close" autofocus></button></form>
+      <div id="proofPage" class="paperbox"></div>
+    </dialog>
+    <div id="printRoot"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <dialog class="modal" id="confirmDialog">
+      <form method="dialog">
+        <h2 id="dialogTitle"></h2>
+        <p id="dialogBody"></p>
+        <div class="dialog-actions">
+          <button class="btn" value="cancel" id="dialogCancel"></button
+          ><button
+            class="btn primary"
+            value="confirm"
+            id="dialogConfirm"
+          ></button>
+        </div>
+      </form>
+    </dialog>
+    <input type="file" id="importFile" accept=".json,application/json" hidden />
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

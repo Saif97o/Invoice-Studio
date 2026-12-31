@@ -1,0 +1,26 @@
+{
+  "name": "invoice-studio",
+  "version": "3.0.0",
+  "description": "Bilingual print-ready invoice workspace",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "lint": "biome lint --diagnostic-level=error src",
+    "typecheck": "tsc --noEmit",
+    "verify": "npm run lint && npm run typecheck && npm test && npm run build && node tests/assets.mjs"
+  },
+  "author": "Saif S. Seead",
+  "type": "module",
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.8",
+    "@fontsource-variable/inter": "^6.0.2",
+    "@fontsource-variable/noto-sans-arabic": "^6.0.1",
+    "@types/node": "^22.20.8",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "private": true
+}
