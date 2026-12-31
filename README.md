@@ -10,6 +10,14 @@
 Designed & Developed by Saif S. Seead.
 </div>
 
+## نبذة عن المشروع
+
+**Invoice Studio** تطبيق ويب يساعد أصحاب المتاجر والمطابع والمستقلين على إصدار فواتير مبيعات بالعربية أو الإنجليزية. تضيف شعارك وخدماتك مرة واحدة، ثم تُدخل بنود كل طلب ليحسب التطبيق الإجمالي ويعرضه رقماً وكتابةً. يمكنك طباعة الفاتورة أو حفظها بصيغة PDF، والرجوع إليها من سجل محفوظ في متصفحك.
+
+## About the project
+
+**Invoice Studio** helps shop owners, print studios, and freelancers create sales invoices in Arabic or English. Set up your logo and services once, then enter each order’s items to see the total in figures and words. Print the invoice, save it as a PDF, or find it later in your browser’s local archive.
+
 ## الاستخدام
 
 داخل إعدادات المتجر ارفع شعارك وأضف الخدمات وبيانات التواصل والعملة. اختر قالب الفاتورة ولغتها بصورة مستقلة عن لغة الواجهة. أضف اسم الزبون والبنود والكميات والأسعار ثم كبّر المعاينة. يحفظ زر الطباعة الفاتورة قبل فتح نافذة اختيار الطابعة أو PDF. يضع اختصار الطباعة علامة مسودة على التعديلات غير المحفوظة في المحرر.
