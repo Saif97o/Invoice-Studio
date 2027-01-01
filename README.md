@@ -1,14 +1,19 @@
-<div align="center">
-<img width="76" src="public/favicon.svg" alt="Invoice Studio">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="press/night.svg">
+  <img src="press/day.svg" width="100%" alt="Invoice Studio · إعداد فواتير المبيعات">
+</picture>
 
-# Invoice Studio 3.0
+<p dir="rtl"><strong>أضف بنود الطلب وراجع الإجمالي رقمًا وكتابة قبل طباعة الفاتورة.</strong></p>
 
-**فواتير مبيعات ثنائية اللغة | Bilingual invoicing for print and digital delivery**
+Create an Arabic or English invoice, check totals and keep a local backup.
 
-[**فتح منظومة الفواتير · Launch Invoice Studio**](https://saif97o.github.io/Invoice-Studio/) · [دليل النشر](#deployment) · [Verification](#verification)
+<p align="center">
+  <a href="https://saif97o.github.io/Invoice-Studio/"><img src="press/action.svg" width="360" alt="أنشئ فاتورة · Create an invoice"></a>
+</p>
 
-Designed & Developed by Saif S. Seead.
-</div>
+<p align="center"><code>JavaScript · Vite · PDF</code></p>
+
+![Invoice Studio · معاينة الواجهة](https://raw.githubusercontent.com/Saif97o/Saif-Studio-Hub/main/public/images/Invoice-Studio.webp)
 
 ## نبذة عن المشروع
 
@@ -84,4 +89,6 @@ Vite + TypeScript entry and configuration, checked JavaScript modules, responsiv
 
 The application stores data locally, without synchronization, authentication or server backups. Pages sites on the same origin can share browser storage. For sensitive records use a dedicated trusted origin and keep JSON backups private. Do not commit exports or credentials. Deploying this package does not move data from the original site.
 
-Designed & Developed by Saif S. Seead.
+---
+
+<p align="center"><sub>Designed &amp; Developed by Saif S. Seead &nbsp; · &nbsp; GitHub: @saifiv</sub></p>
